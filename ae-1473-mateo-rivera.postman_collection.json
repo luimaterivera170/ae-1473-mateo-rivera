@@ -1,0 +1,60 @@
+{
+  "info": {
+    "_postman_id": "3aacb1a7-a590-4ea2-9ad3-7fadd4f78b53",
+    "name": "ae-1473-mateo-rivera",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55015962",
+    "_collection_link": "https://go.postman.co/collection/55015962-3aacb1a7-a590-4ea2-9ad3-7fadd4f78b53?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "POST Create Book",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  alquimista, el  \",\r\n  \"author\": \"paulo coelho\",\r\n  \"priceUsd\": 12.50\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/api/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET List Books",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8787/api/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
